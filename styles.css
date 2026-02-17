@@ -1,0 +1,190 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+header {
+    margin: 44px 100px 76px;
+
+}
+
+body {
+    margin-bottom: 40px;
+}
+
+.link {
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+    line-height: 21px;
+    color: #17233D;
+    margin-right: 36px;
+
+
+}
+
+.button-one {
+    width: 124px;
+    height: 51px;
+    background: #6FBF44;
+    border-radius: 6px;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #4CB538;
+    line-height: 24px;
+
+
+}
+
+.image-logo {
+    width: 595px;
+    height: 500px;
+    display: inline-block;
+    margin-left: 155px;
+    margin-top: 50px;
+
+
+
+}
+
+section {
+    display: inline-block;
+    margin-left: 65px;
+    width: 493px;
+
+}
+
+h1 {
+
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    color: #161A49;
+    margin-bottom: 55px;
+    height: 164px;
+
+}
+
+p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    color: #4B505A;
+    height: 99px;
+    margin-bottom: 55px;
+}
+
+.button-two {
+
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    color: #ffffff;
+    background: #6FBF44;
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    border: 1px solid #4CB538;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(4, 73, 4);
+    border: none;
+
+}
+
+button:active {
+    background: rgb(140, 250, 149);
+    border: none;
+
+}
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 0%;
+        margin: 0%;
+
+    }
+
+    .link {
+        display: none;
+    }
+
+    .button-one {
+        margin: 3% auto;
+        display: block;
+        margin-left: 65%;
+        position: absolute;
+        
+
+
+    }
+
+    main {
+        position: sticky;
+        height: 100vh;
+        display: flex;
+
+
+
+
+    }
+
+
+    .image-logo {
+        display: block;
+        position: absolute;
+        bottom: 30px;
+        top: auto;
+        left: 11%;
+        transform: translateX(-50%);
+        width: 312px;
+        height: 288px;
+
+    }
+
+    .button-two {
+        margin-left: 20%;
+        display: block;
+        margin-top: 30%;
+    }
+
+    p {
+        width: 304px;
+        height: 165px;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 33px;
+        letter-spacing: 0.5px;
+        text-align: center;
+        margin-left: -5%;
+        margin-bottom: -10%;
+    }
+
+    h1 {
+        width: 278px;
+        height: 60px;
+        font-weight: 700;
+        font-size: 30px;
+        line-height: 30px;
+        letter-spacing: 0.6px;
+        text-align: center;
+        margin-top: 30%;
+        margin-left: 0%;
+
+
+
+
+    }
+
+
+}
